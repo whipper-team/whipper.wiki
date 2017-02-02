@@ -30,10 +30,10 @@ sudo apt install  cdparanoia cdrdao libgstreamer1.0 python-gst0.10 python-musicb
 pip install pycdio --user
 ```
 
-Unfortunately the gst-0.10 libraries are not available on Ubuntu 16.10 However some users have had success downloading the packages from http://packages.ubuntu.com/xenial/amd64 and installing manually.
+Unfortunately the gst-0.10 libraries are not available on Ubuntu 16.10 However some users have had success downloading the packages from http://packages.ubuntu.com/xenial/allpackages and installing manually.
 
-- gstreamer0.10-plugins-good_0.10.31-3+nmu4ubuntu2.16.04.2_amd64.deb
-- gstreamer0.10-plugins-base_0.10.36-2_amd64.deb
-- libpng12-0_1.2.54-1ubuntu1_amd64.deb
+- `gstreamer0.10-plugins-good_0.10.31-3+nmu4ubuntu2.16.04.2_amd64.deb`
+- `gstreamer0.10-plugins-base_0.10.36-2_amd64.deb`
+- `libpng12-0_1.2.54-1ubuntu1_amd64.deb`
 
 The plan is to remove this dependency completely.
