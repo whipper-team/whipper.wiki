@@ -1,5 +1,3 @@
-# Required Dependencies
-
 Whipper relies on the following packages in order to run correctly and provide all the supported features:
 
 - [cdparanoia](https://www.xiph.org/paranoia/), for the actual ripping
