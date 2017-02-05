@@ -14,19 +14,18 @@ Whipper relies on the following packages in order to run correctly and provide a
 - [libsndfile](http://www.mega-nerd.com/libsndfile/), for reading wav files
 - [flac](https://xiph.org/flac/), for reading flac files
 - [sox](http://sox.sourceforge.net/), for track peak detection
+- [python-gobject-2](https://packages.debian.org/en/jessie/python-gobject-2), required by `task.py`
 
 ## Getting Dependencies
 
 ### Ubuntu
 
 ```
-# Prerequisites
-sudo apt install build-essential python-dev python-pip libcdio-dev libiso9660-dev swig pkg-config
-
 # Core components
-sudo apt install  cdparanoia cdrdao libgstreamer1.0 python-gst0.10 python-musicbrainzngs python-setuptools python-cddb libsndfile1-dev flac sox
+sudo apt-get install cdparanoia cdrdao flac gstreamer0.10-plugins-base gstreamer0.10-plugins-good libcdio-dev libsndfile1-dev python-cddb python-gst0.10 python-gobject python-musicbrainzngs python-mutagen python-setuptools sox
 
 # Pip components
+sudo apt-get install libiso9660-dev python-pip swig
 pip install pycdio --user
 ```
 
