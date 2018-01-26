@@ -1,4 +1,4 @@
-Whipper relies on the following packages in order to run correctly and provide all the supported features:
+Whipper 0.5.1 relies on the following packages in order to run correctly and provide all the supported features:
 
 - [cdparanoia](https://www.xiph.org/paranoia/), for the actual ripping
 - [cdrdao](http://cdrdao.sourceforge.net/), for session, TOC, pre-gap, and ISRC extraction
